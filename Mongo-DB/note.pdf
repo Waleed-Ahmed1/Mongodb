@@ -1,0 +1,3 @@
+All the things are saved in js file so its shell commands not js 
+so all commands are used in python so little syntax changed
+pymongo file contains logic to make a connection or insert data using python
